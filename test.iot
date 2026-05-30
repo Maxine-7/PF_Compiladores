@@ -1,0 +1,10 @@
+device led as bool;
+set led to on;
+
+every 5 s do {
+    read led;
+}
+
+if led == on then {
+    set led to off;
+}
